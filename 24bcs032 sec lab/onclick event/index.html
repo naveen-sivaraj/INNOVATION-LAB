@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function showInnerText(){
+        let content = document.getElementById("demo").innerText;
+        document.getElementById("data").innerText = content;
+      }
+
+      function showInnerHtml() {
+        let content = document.getElementById("demo").innerHTML;
+        document.getElementById("data").innerHTML = content;
+      }
+    </script>
+  </head>
+
+
+  +
+  <body>
+    <script src="./script.js"></script>
+    <div id="demo">welcome to <b>javascript</b></div>
+
+    <br /><br />
+
+    <button onclick=" showInnerText">ckick for innertext</button>
+    <br /><br />
+    <button onclick="showInnerHtml">click the inner/html</button>
+    <br /><br />
+    <div id="data"></div>
+  </body>
+</html>
